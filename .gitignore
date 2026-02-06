@@ -1,0 +1,94 @@
+# =========================
+# OS / System
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editors
+# =========================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.local
+.env.*
+!.env.example
+
+# =========================
+# Node / Frontend
+# =========================
+node_modules/
+dist/
+build/
+.next/
+out/
+.cache/
+.npm/
+.pnpm-store/
+
+# Lock files (KEEP these in most projects)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# =========================
+# Java / Maven / Gradle
+# =========================
+target/
+out/
+.m2/
+.gradle/
+
+*.jar
+*.war
+*.ear
+
+# Maven backups
+pom.xml.tag
+pom.xml.releaseBackup
+release.properties
+.flattened-pom.xml
+
+# =========================
+# Testing / Coverage
+# =========================
+coverage/
+.nyc_output/
+*.lcov
+
+# =========================
+# Temporary / Runtime
+# =========================
+tmp/
+temp/
+*.tmp
+*.pid
+*.seed
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.old
+*.orig
